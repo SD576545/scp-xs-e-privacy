@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SCP XS ALONE 隐私政策</title>
+<title>SCP XS 隐私政策</title>
 <style>
   :root { color-scheme: light dark; }
   body {
@@ -37,10 +36,10 @@
 </head>
 <body>
 <main>
-  <h1>SCP XS ALONE 隐私政策</h1>
-  <p class="meta">生效日期：2026 年 12 月 13 日 ｜ 更新日期：2026 年 12 月 30 日 ｜ 版本：1.2</p>
+  <h1>SCP XS 隐私政策</h1>
+  <p class="meta">生效日期：2026 年 12 月 13 日　|　更新日期：2026 年 12 月 13 日　|　版本：1.1</p>
 
-  <p>本隐私政策由 <strong>SXPXS</strong>（以下简称"我们"）制定，适用于我们运营的手机游戏 <strong>SCP XS ALONE</strong>（包名：<code>org.containment.game</code>，以下简称"本游戏"）。我们深知个人信息对你的重要性，并会尽力保护你的个人信息安全。请在使用本游戏前仔细阅读并理解本政策。</p>
+  <p>本隐私政策由 <strong>SXPXS</strong>（以下简称“我们”）制定，适用于我们运营的手机游戏 <strong>SCP XS</strong>（包名：<code>org.containment.game</code>，以下简称“本游戏”）。我们深知个人信息对你的重要性，并会尽力保护你的个人信息安全。请在使用本游戏前仔细阅读并理解本政策。</p>
 
   <h2>一、我们收集哪些信息</h2>
   <p>我们仅收集实现游戏功能所必需的信息，具体如下：</p>
@@ -67,7 +66,7 @@
       <tr>
         <td>设备标识符</td>
         <td>Android ID、OAID/GAID（广告标识符）</td>
-        <td>用于账号安全风控、防作弊与设备绑定；仅在点击"同意"后由 TapSDK 采集，不用于广告推送</td>
+        <td>用于账号安全风控、防作弊与设备绑定；仅在点击“同意”后由 TapSDK 采集，不用于广告推送</td>
       </tr>
       <tr>
         <td>传感器信息</td>
@@ -84,7 +83,7 @@
   <p>我们<strong>不会</strong>收集你的精确地理位置、通讯录、短信、相册、身份证号码、银行卡号等与游戏功能无关的信息。</p>
 
   <h2>二、获取信息的时机与第三方 SDK</h2>
-  <p>首次启动游戏时，我们会先展示隐私政策弹窗。只有在你点击"同意并进入游戏"后，游戏引擎与 TapSDK 才会启动并采集上述信息；点击"不同意并退出"时，游戏不会采集任何个人信息。你的选择会被记住，你也可以随时通过设置中的应用信息清除数据，重新阅读并选择。</p>
+  <p>首次启动游戏时，我们会先展示隐私政策弹窗。只有在你点击“同意并进入游戏”后，游戏引擎与 TapSDK 才会启动并采集上述信息；点击“不同意并退出”时，游戏不会采集任何个人信息。你的选择会被记住，你也可以随时通过设置中的应用信息清除数据，重新阅读并选择。</p>
   <p>本游戏接入的第三方 SDK 为 <strong>TapSDK</strong>（易玩（上海）网络科技有限公司），用于 TapTap 登录、实名认证与未成年人防沉迷。TapSDK 仅在取得你的同意后初始化，不会在同意前读取设备标识符、传感器列表或其他个人信息。</p>
 
   <h2>三、我们申请的权限</h2>
@@ -128,10 +127,10 @@
   <p>如你对本政策或个人信息保护有任何问题、意见或投诉，可通过以下方式联系：</p>
   <ul>
     <li>玩家交流 QQ 群：<strong>1131578557</strong></li>
-    <li>TapTap 游戏社区：<strong>SCP XS ALONE</strong>（App ID：1005517）</li>
+    <li>TapTap 游戏社区：<strong>SCP XS</strong>（App ID：1005517）</li>
   </ul>
   <p>我们会在收到你的请求后 15 个工作日内予以答复。</p>
 </main>
-<footer>© 2026 SXPXS · SCP XS ALONE</footer>
+<footer>© 2026 SXPXS · SCP XS</footer>
 </body>
 </html>
