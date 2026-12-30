@@ -1,1 +1,3 @@
-# scp-xs-alone-privacy
+# SCP XS 隐私政策
+
+在线版：https://sd576545.github.io/scp-xs-e-privacy/
